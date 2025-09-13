@@ -1,0 +1,33 @@
+# LangGraph Multi-Agent System Requirements
+# ==========================================
+
+# Core LangGraph and LangChain
+langgraph>=0.0.60
+langchain>=0.1.0
+langchain-core>=0.1.0
+langchain-openai>=0.1.0
+
+# FastAPI for MCP server
+fastapi>=0.104.0
+uvicorn>=0.24.0
+
+# Database and persistence
+sqlalchemy>=2.0.0
+
+# HTTP client for MCP integration
+httpx>=0.25.0
+
+# Data validation and serialization
+pydantic>=2.0.0
+
+# Async support
+asyncio  # Built-in with Python
+
+# Optional: For enhanced functionality
+numpy>=1.24.0
+pandas>=2.0.0
+python-dotenv>=1.0.0
+
+# Development and testing
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
